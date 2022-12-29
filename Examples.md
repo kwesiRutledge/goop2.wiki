@@ -2,11 +2,15 @@ In this page, we will present several examples which show how Goop2 can be used.
 
 # Solving Linear Programs
 
-![LP Example for "x -3"](https://github.com/kwesiRutledge/goop2/blob/main/images/lp-example1.png)
+![LP Example for "x -3"](https://github.com/kwesiRutledge/goop2/blob/main/images/lp-example1/lp-example1.png)
 
 The fist example we will study is a Linear Program that goop2 successfully solves using Gurobi.
 
-Consider the following simple linear programming problem
+Consider the following simple linear programming problem:
+
+<img src="https://github.com/kwesiRutledge/goop2/blob/main/images/lp-example1/lp1-statement.png" width="25%" alt="LP Formulation for Example 1"/>
+
+To model and solve this problem, the following code was used (Using version 0.1.1 of Goop2).
 
 ```
 /*
