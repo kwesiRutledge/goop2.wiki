@@ -10,7 +10,7 @@ Consider the following simple linear programming problem:
 
 <img src="https://github.com/kwesiRutledge/goop2/blob/main/images/lp-example1/lp1-statement.png" width="25%" alt="LP Formulation for Example 1"/>
 
-To model and solve this problem, the following code was used (Using version 0.1.1 of Goop2).
+To model and solve this problem, the following code was used (Using version 0.1.1 of Goop2). Note that this script also includes plotting code and so it is much longer than would be needed if you are only _solving_ a linear program.
 
 ```
 /*
