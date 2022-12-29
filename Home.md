@@ -2,7 +2,7 @@ Welcome to the goop2 wiki!
 
 Goop2 can solve simple LPs such as the one shown here:
 
-![LP Example for "x -3"](https://github.com/kwesiRutledge/goop2/blob/main/images/lp-example1.png)
+![LP Example for "x -3"](https://github.com/kwesiRutledge/goop2/blob/main/images/lp-example1/lp-example1.png)
 
 ```
 /*
